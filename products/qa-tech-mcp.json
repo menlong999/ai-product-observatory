@@ -1,0 +1,38 @@
+{
+  "id": "qa-tech-mcp",
+  "name": "QA.tech MCP",
+  "category": "浏览器 QA / MCP",
+  "date": "2026-11-26",
+  "description": "让 IDE Agent 复用独立 QA 环境与浏览器测试结果。",
+  "facts": "让 IDE Agent 复用独立 QA 环境与浏览器测试结果。",
+  "signals": "11/26 PH 第 2、222 points；官方 11/20 已写到 MCP 接入和项目范围权限，本周是传播，不是首次实现。",
+  "why": "让 IDE 发起测试，但由独立环境决定是否复现，并保留运行标识。",
+  "creator": "QA.tech 团队把 QA 记录和工具接入编码入口。",
+  "learn": "让 IDE 发起测试，但由独立环境决定是否复现，并保留运行标识。",
+  "china_localization": "国产研发工具可先接只读结果、失败截图裁剪和项目级权限。",
+  "limits": "未验证测试账户隔离或通过率；有链接可访问的分享不等于仅项目成员可见。",
+  "worth": "Maybe",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/11/26"
+    },
+    {
+      "platform": "官方",
+      "url": "https://qa.tech/changelog/2026-11-20"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "让 IDE Agent 复用独立 QA 环境与浏览器测试结果。",
+      "signal": "11/26 PH 第 2、222 points；官方 11/20 已写到 MCP 接入和项目范围权限，本周是传播，不是首次实现。"
+    }
+  ]
+}

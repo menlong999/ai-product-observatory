@@ -1,0 +1,38 @@
+{
+  "id": "hostinger-headless",
+  "name": "Hostinger Headless",
+  "category": "小企业站点后端",
+  "date": "2026-11-27",
+  "description": "将 AI 生成的网站前端接向托管业务后端，面向发布后的网站运营。",
+  "facts": "将 AI 生成的网站前端接向托管业务后端，面向发布后的网站运营。",
+  "signals": "11/27 官方发布；未取得独立客户迁移、订单或收入数据。",
+  "why": "把页面生成与后端所有权、运营、数据出口分开验收。",
+  "creator": "Hostinger 以站点上线后的业务管理为切入点。",
+  "learn": "把页面生成与后端所有权、运营、数据出口分开验收。",
+  "china_localization": "国内小商家可用现有小程序或支付服务做只读商品展示，再验证迁移。",
+  "limits": "未核实供应商依赖、迁出完备性及规模化使用。不因厂商品牌上调趋势。",
+  "worth": "Maybe",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://www.hostinger.com/blog/hostinger-headless-launch/"
+    },
+    {
+      "platform": "官方文档",
+      "url": "https://www.hostinger.com/support/how-to-create-a-hostinger-headless-project-with-your-ai-coding-tool/"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "将 AI 生成的网站前端接向托管业务后端，面向发布后的网站运营。",
+      "signal": "11/27 官方发布；未取得独立客户迁移、订单或收入数据。"
+    }
+  ]
+}

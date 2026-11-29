@@ -1,0 +1,38 @@
+{
+  "id": "railtown-model-eval",
+  "name": "Railtown 模型评估",
+  "category": "部署与任务评估",
+  "date": "2026-11-27",
+  "description": "预告用真实 Agent 历史运行数据比较设备端、私有部署和云模型。",
+  "facts": "预告用真实 Agent 历史运行数据比较设备端、私有部署和云模型。",
+  "signals": "11/27 公司公告；已有 Swift ADK 追踪导出，评估能力仍待开放。",
+  "why": "固定真实任务与验收标准，再测模型和部署，不先承诺降本。",
+  "creator": "Railtown 将模型替换问题放到现有遥测与实际任务，而非通用榜单。",
+  "learn": "固定真实任务与验收标准，再测模型和部署，不先承诺降本。",
+  "china_localization": "适合在本地知识助手、政企内网用脱敏样本比较适用任务。",
+  "limits": "未验证工具已可用、ROI 或企业采用；Apple PCC 是云端。",
+  "worth": "Maybe",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://railtownaitechnologies.com/railtown-ai-introduces-model-evaluation-technology-to-help-reduce-inference-costs-and-expand-model-choice/"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/RailtownAI/Railtracks-swift"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "预告用真实 Agent 历史运行数据比较设备端、私有部署和云模型。",
+      "signal": "11/27 公司公告；已有 Swift ADK 追踪导出，评估能力仍待开放。"
+    }
+  ]
+}

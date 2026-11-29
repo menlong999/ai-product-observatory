@@ -1,0 +1,38 @@
+{
+  "id": "teaserkit",
+  "name": "TeaserKit",
+  "category": "独立创作者视频工具",
+  "date": "2026-11-22",
+  "description": "编码 Agent 生成代码场景，让渲染器输出品牌化短片；可逐场修改。",
+  "facts": "编码 Agent 生成代码场景，让渲染器输出品牌化短片；可逐场修改。",
+  "signals": "11/22 官方教程与厂商公示样片；本轮滚动窗口边界，未采用未核实 PH 排名。",
+  "why": "可复用品牌和画面模板，人工验收字可读、真实产品、音乐版权。",
+  "creator": "厂商用自家发布片演示流程，公开展示一次性购买定价。",
+  "learn": "可复用品牌和画面模板，人工验收字可读、真实产品、音乐版权。",
+  "china_localization": "可试国产发布场景的竖版演示，但不直接套用海外曲库许可。",
+  "limits": "条款及实际销售未核实，自动检查不是内容真实性或授权保证。",
+  "worth": "Maybe",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方教程",
+      "url": "https://teaserkit.com/guides/video-with-coding-agent"
+    },
+    {
+      "platform": "官网",
+      "url": "https://teaserkit.com/"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "编码 Agent 生成代码场景，让渲染器输出品牌化短片；可逐场修改。",
+      "signal": "11/22 官方教程与厂商公示样片；本轮滚动窗口边界，未采用未核实 PH 排名。"
+    }
+  ]
+}

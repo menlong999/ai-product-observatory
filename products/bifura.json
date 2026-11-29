@@ -1,0 +1,38 @@
+{
+  "id": "bifura",
+  "name": "Bifura",
+  "category": "AI 渠道可读性",
+  "date": "2026-11-26",
+  "description": "检查公开页面的抓取、文本与结构化信息，以及页面能否支撑买家问答。",
+  "facts": "检查公开页面的抓取、文本与结构化信息，以及页面能否支撑买家问答。",
+  "signals": "PH 11/26 排第 4、172 points；有制作者原始说明与讨论。",
+  "why": "产品事实用结构化字段、原文可定位证据和可复问案例比单靠图片更好验。",
+  "creator": "制作者强调能核查的是页面可读性，不许诺模型推荐排序。",
+  "learn": "产品事实用结构化字段、原文可定位证据和可复问案例比单靠图片更好验。",
+  "china_localization": "可做中文商品详情的证据缺口诊断，不把公开抓取结果外推到平台客服内部索引。",
+  "limits": "未证实具体平台或模型能读到，也未见转化率改善。",
+  "worth": "Yes",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/bifura"
+    },
+    {
+      "platform": "Product Hunt 日榜",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/11/26"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "检查公开页面的抓取、文本与结构化信息，以及页面能否支撑买家问答。",
+      "signal": "PH 11/26 排第 4、172 points；有制作者原始说明与讨论。"
+    }
+  ]
+}

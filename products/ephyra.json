@@ -1,0 +1,38 @@
+{
+  "id": "ephyra",
+  "name": "Ephyra",
+  "category": "性质测试",
+  "date": "2026-11-24",
+  "description": "让 Agent 编写测试生成器，用可执行不变量筛选并复跑失败输入。",
+  "facts": "让 Agent 编写测试生成器，用可执行不变量筛选并复跑失败输入。",
+  "signals": "Datadog 自报：26 个系统中发现 535 个此前未知的缺陷，313 已修。",
+  "why": "复用的核心是性质断言、可复跑样本和修复验证，不是让模型给自己打分。",
+  "creator": "Datadog 工程团队把生成测试与自动化检查拆开。",
+  "learn": "复用的核心是性质断言、可复跑样本和修复验证，不是让模型给自己打分。",
+  "china_localization": "在自有测试环境对订单、账务或库存先写不变量。",
+  "limits": "数字为作者统计，不是客户效果，不代表每条缺陷可远程利用；本期未复测。",
+  "worth": "Yes",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/datadog-labs/ephyra"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "让 Agent 编写测试生成器，用可执行不变量筛选并复跑失败输入。",
+      "signal": "Datadog 自报：26 个系统中发现 535 个此前未知的缺陷，313 已修。"
+    }
+  ]
+}

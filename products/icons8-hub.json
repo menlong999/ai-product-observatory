@@ -1,0 +1,42 @@
+{
+  "id": "icons8-hub",
+  "name": "Hub by Icons8",
+  "category": "会话调度",
+  "date": "2026-11-26",
+  "description": "自托管界面把 Claude Code / Codex 会话的等待与决策集中到一处。",
+  "facts": "自托管界面把 Claude Code / Codex 会话的等待与决策集中到一处。",
+  "signals": "PH 11/26 日榜第 1、429 points（本次榜单快照）。",
+  "why": "用人需要作决定的事件排队，而不只是堆更多终端。",
+  "creator": "Icons8 公开了其旧后端改造的团队记录。",
+  "learn": "用人需要作决定的事件排队，而不只是堆更多终端。",
+  "china_localization": "近端或内网运行可先试只读决策队列，不默认开远程连接。",
+  "limits": "内部项目速度是作者自报，没有对照团队或普适吞吐证明；自托管不等于模型推理不出端。",
+  "worth": "Yes",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://icons8.com/blog/articles/ai-agent-orchestration-hub/"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/icons8/hub"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/11/26"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "自托管界面把 Claude Code / Codex 会话的等待与决策集中到一处。",
+      "signal": "PH 11/26 日榜第 1、429 points（本次榜单快照）。"
+    }
+  ]
+}

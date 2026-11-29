@@ -1,0 +1,34 @@
+{
+  "id": "claude-ship",
+  "name": "Claude Ship",
+  "category": "PR 交付与审批",
+  "date": "2026-11-23",
+  "description": "将既有 Code Review、PR Steward 和 Claude Approvals 组合成 PR 流程；后两者为 beta。",
+  "facts": "将既有 Code Review、PR Steward 和 Claude Approvals 组合成 PR 流程；后两者为 beta。",
+  "signals": "11/23 官方发布；厂商称用于自身多条 PR，未披露可复核采用率。",
+  "why": "先用 observe mode 记下同一 PR 的人审与建议分歧，再定哪些变更不能自动批。",
+  "creator": "Anthropic 把审批政策放在仓库内供团队管理。",
+  "learn": "先用 observe mode 记下同一 PR 的人审与建议分歧，再定哪些变更不能自动批。",
+  "china_localization": "适合与国内 Git 托管结合做分级审阅，合规审批保留独立人员和规则。",
+  "limits": "产品可能漏掉缺陷；模型建议或批准不是生产正确性证明，发布还依赖仓库与 CI 策略。",
+  "worth": "Yes",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "将既有 Code Review、PR Steward 和 Claude Approvals 组合成 PR 流程；后两者为 beta。",
+      "signal": "11/23 官方发布；厂商称用于自身多条 PR，未披露可复核采用率。"
+    }
+  ]
+}

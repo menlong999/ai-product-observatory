@@ -1,0 +1,38 @@
+{
+  "id": "pydantic-pax",
+  "name": "Pax by Pydantic",
+  "category": "可组合 harness",
+  "date": "2026-11-25",
+  "description": "Pydantic AI Harness SDK 的官方终端 Agent；编码能力作为可组合组件。",
+  "facts": "Pydantic AI Harness SDK 的官方终端 Agent；编码能力作为可组合组件。",
+  "signals": "官方 11/25 发布文章，PH 11/26 第 5、132 points。",
+  "why": "拆开会话循环与工具包，可以保留运行时而替换行业能力。",
+  "creator": "Pydantic 团队用终端产品演示 Harness SDK 的组合能力。",
+  "learn": "拆开会话循环与工具包，可以保留运行时而替换行业能力。",
+  "china_localization": "可先做复用同一运行时的只读研发表单或内部工单组件。",
+  "limits": "Harness 和 Pax 为 beta，未验证 API 稳定性、模型可替换成本或运行质量。",
+  "worth": "Yes",
+  "observed_at": "2026-11-29",
+  "first_seen": "2026-W48",
+  "last_seen": "2026-W48",
+  "weeks": [
+    "2026-W48"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://pydantic.dev/articles/pax-harness-beta"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/11/26"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W48",
+      "event": "Pydantic AI Harness SDK 的官方终端 Agent；编码能力作为可组合组件。",
+      "signal": "官方 11/25 发布文章，PH 11/26 第 5、132 points。"
+    }
+  ]
+}
