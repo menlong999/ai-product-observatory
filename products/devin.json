@@ -1,0 +1,38 @@
+{
+  "id": "devin",
+  "name": "Devin Bots",
+  "category": "长期委派 / 并行会话",
+  "date": "2026-12-03",
+  "description": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
+  "facts": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
+  "signals": "Cognition 自报自 9 月以来日均合并 PR 增长 95%；不等于 Bots 单独贡献、验收率或客户成本。",
+  "why": "对同类维护任务记录合格任务总量、通过验收的结果、算力和审阅返工；国内可从可回滚的自有仓库开始。",
+  "creator": "官方用 Android 功能对齐说明经常委派的工作，未提供该样例完整对照。",
+  "learn": "对同类维护任务记录合格任务总量、通过验收的结果、算力和审阅返工；国内可从可回滚的自有仓库开始。",
+  "china_localization": "国内可从可回滚的自有仓库开始。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Yes",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://cognition.com/blog/cognition-at-78b"
+    },
+    {
+      "platform": "官方",
+      "url": "https://devin.ai/bots"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
+      "signal": "Cognition 自报自 9 月以来日均合并 PR 增长 95%；不等于 Bots 单独贡献、验收率或客户成本。"
+    }
+  ]
+}

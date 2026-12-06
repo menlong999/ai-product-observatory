@@ -1,0 +1,38 @@
+{
+  "id": "one",
+  "name": "One by withone.ai",
+  "category": "Agent 权限",
+  "date": "2026-12-01",
+  "description": "官方示例按 Agent、应用和动作授权；只读授权会在调用提供方前拒绝写请求，并记下拦截。",
+  "facts": "官方示例按 Agent、应用和动作授权；只读授权会在调用提供方前拒绝写请求，并记下拦截。",
+  "signals": "PH 日榜 #2、298 points（12 月 6 日快照）；未独立审计集成覆盖及日志保留。",
+  "why": "记录授权决定、供应商提交与用户收据三个状态；国产 ERP/IM 的第一步应是最小只读授权与撤销验证。",
+  "creator": "创始人把应用接入与权限、日志打包。",
+  "learn": "记录授权决定、供应商提交与用户收据三个状态；国产 ERP/IM 的第一步应是最小只读授权与撤销验证。",
+  "china_localization": "国产 ERP/IM 的第一步应是最小只读授权与撤销验证。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Yes",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://www.withone.ai/blog/introducing-one-trust-layer-for-ai-agents"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/1"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "官方示例按 Agent、应用和动作授权；只读授权会在调用提供方前拒绝写请求，并记下拦截。",
+      "signal": "PH 日榜 #2、298 points（12 月 6 日快照）；未独立审计集成覆盖及日志保留。"
+    }
+  ]
+}

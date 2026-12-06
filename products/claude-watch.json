@@ -1,0 +1,42 @@
+{
+  "id": "claude-watch",
+  "name": "Claude for Apple Watch",
+  "category": "穿戴入口",
+  "date": "2026-12-01",
+  "description": "可启动或继续语音会话，部分动作可审批；官方日历和提醒事项指南区分 Watch 上的读取与受支持 iOS 界面的写入。",
+  "facts": "可启动或继续语音会话，部分动作可审批；官方日历和提醒事项指南区分 Watch 上的读取与受支持 iOS 界面的写入。",
+  "signals": "官方发布和权限文档；可用性受方案、组织设置和功能限制，未真机测试。",
+  "why": "把设备上看到、批准、实际写入分开；国内硬件先做只读摘要和明确的最终状态，不把触屏操作当作写入回执。",
+  "creator": "Anthropic 将交互与审批待办延伸到手腕。",
+  "learn": "把设备上看到、批准、实际写入分开；国内硬件先做只读摘要和明确的最终状态，不把触屏操作当作写入回执。",
+  "china_localization": "国内硬件先做只读摘要和明确的最终状态，不把触屏操作当作写入回执。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+    },
+    {
+      "platform": "官方",
+      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    },
+    {
+      "platform": "官方",
+      "url": "https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "可启动或继续语音会话，部分动作可审批；官方日历和提醒事项指南区分 Watch 上的读取与受支持 iOS 界面的写入。",
+      "signal": "官方发布和权限文档；可用性受方案、组织设置和功能限制，未真机测试。"
+    }
+  ]
+}

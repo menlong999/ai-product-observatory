@@ -1,0 +1,38 @@
+{
+  "id": "relai-agent-eval-loop",
+  "name": "RELAI Agent Eval Loop",
+  "category": "Agent 评测",
+  "date": "2026-12-01",
+  "description": "从修复前的 checkout 挑用例，隐藏修复测试，建立正反样本，冻结用例后评估 Agent 配置变更。",
+  "facts": "从修复前的 checkout 挑用例，隐藏修复测试，建立正反样本，冻结用例后评估 Agent 配置变更。",
+  "signals": "PH 日榜 #3、222 points（12 月 6 日快照）；开源实现可审，未复跑，未取得独立留出集成绩。",
+  "why": "固定同一模型、预算和工具权限，在未用于调参的独立任务上评估；国内可从已有中文工单抽样。",
+  "creator": "项目制作者把历史失败从复盘记录变成可评估的样本。",
+  "learn": "固定同一模型、预算和工具权限，在未用于调参的独立任务上评估；国内可从已有中文工单抽样。",
+  "china_localization": "国内可从已有中文工单抽样。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Yes",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/relai-ai/agent-eval-loop"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/1"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "从修复前的 checkout 挑用例，隐藏修复测试，建立正反样本，冻结用例后评估 Agent 配置变更。",
+      "signal": "PH 日榜 #3、222 points（12 月 6 日快照）；开源实现可审，未复跑，未取得独立留出集成绩。"
+    }
+  ]
+}

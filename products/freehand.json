@@ -1,0 +1,38 @@
+{
+  "id": "freehand",
+  "name": "Microsoft Research Freehand",
+  "category": "精简 Agent Harness",
+  "date": "2026-12-01",
+  "description": "短提示、一个 shell、模型自管上下文，并提供上下文、时间和成本仪表；论文报告前沿模型在作者测试组合中具有分数和成本优势。",
+  "facts": "短提示、一个 shell、模型自管上下文，并提供上下文、时间和成本仪表；论文报告前沿模型在作者测试组合中具有分数和成本优势。",
+  "signals": "arXiv 预印本和开源实现；没有独立复测、普遍胜率或可归因的生产采用数据。",
+  "why": "同模型、同沙箱、同任务、同预算比较 Freehand 和可扩展 Harness；短提示不能代替权限、审批和审计。国内可先测中文自有代码库的低风险任务。",
+  "creator": "高校与 Microsoft Research 作者用最小工具集挑战由外部规则重度编排的 Harness。",
+  "learn": "同模型、同沙箱、同任务、同预算比较 Freehand 和可扩展 Harness；短提示不能代替权限、审批和审计。国内可先测中文自有代码库的低风险任务。",
+  "china_localization": "短提示不能代替权限、审批和审计。国内可先测中文自有代码库的低风险任务。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Yes",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/microsoft/FreeHand"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "短提示、一个 shell、模型自管上下文，并提供上下文、时间和成本仪表；论文报告前沿模型在作者测试组合中具有分数和成本优势。",
+      "signal": "arXiv 预印本和开源实现；没有独立复测、普遍胜率或可归因的生产采用数据。"
+    }
+  ]
+}

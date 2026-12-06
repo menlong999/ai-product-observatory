@@ -1,0 +1,38 @@
+{
+  "id": "obvious",
+  "name": "Obvious",
+  "category": "人审工作流",
+  "date": "2026-12-01",
+  "description": "当前文档提供执行前与执行后停顿；产品展示计划审批及证据汇总。",
+  "facts": "当前文档提供执行前与执行后停顿；产品展示计划审批及证据汇总。",
+  "signals": "PH 日榜 #1、367 points（12 月 6 日快照）；未核验真实审阅节省或保障条款。",
+  "why": "把事前同意与事后验收分开；国内企业可先从只读工作流验证审批点和缺证据时的停机行为。",
+  "creator": "制作者以批准计划、回看证据为交互重点。",
+  "learn": "把事前同意与事后验收分开；国内企业可先从只读工作流验证审批点和缺证据时的停机行为。",
+  "china_localization": "国内企业可先从只读工作流验证审批点和缺证据时的停机行为。",
+  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-06",
+  "first_seen": "2026-W49",
+  "last_seen": "2026-W49",
+  "weeks": [
+    "2026-W49"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://help.obvious.ai/agents/plans"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/1"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W49",
+      "event": "当前文档提供执行前与执行后停顿；产品展示计划审批及证据汇总。",
+      "signal": "PH 日榜 #1、367 points（12 月 6 日快照）；未核验真实审阅节省或保障条款。"
+    }
+  ]
+}
