@@ -1,0 +1,38 @@
+{
+  "id": "agnost-ai",
+  "name": "Agnost AI Evals",
+  "category": "生产评测",
+  "date": "2026-12-08",
+  "description": "从运行轨迹寻找遗漏的失败类型，生成数据集与评分器并在隔离环境验证候选改动。",
+  "facts": "从运行轨迹寻找遗漏的失败类型，生成数据集与评分器并在隔离环境验证候选改动。",
+  "signals": "PH 12/8 日榜第 2；周榜第 12、329 points。",
+  "creator": "发布团队将生产中看似成功的失败作为切入点。",
+  "why": "把生产失败变成候选题，不让候选题自动替换既有门槛。",
+  "learn": "把生产失败变成候选题，不让候选题自动替换既有门槛。",
+  "china": "先用脱敏工单回归，留出与自动选题完全隔离的任务。",
+  "limits": "官方未给本轮独立误报率、客户复测或长期胜率。",
+  "worth": "Yes",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://agnost.ai/evals/"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/agnost-ai?launch=evals-by-agnost-ai"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 12/8 日榜第 2；周榜第 12、329 points。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "switch-ai",
+  "name": "Switch AI",
+  "category": "团队 Agent 接入",
+  "date": "2026-12-09",
+  "description": "把现有 Claude Code、Codex 等接到 Slack、Teams 等协作入口，仓库提供自托管路径。",
+  "facts": "把现有 Claude Code、Codex 等接到 Slack、Teams 等协作入口，仓库提供自托管路径。",
+  "signals": "PH 12/9 日榜第 4；周榜第 7、351 points。",
+  "creator": "项目团队用开源桥接减少每个聊天入口重复搭建运行时。",
+  "why": "给同一会话明确用户、频道和工作区绑定，避免群里会话串给别处。",
+  "learn": "给同一会话明确用户、频道和工作区绑定，避免群里会话串给别处。",
+  "china": "可试国产 IM 只读命令桥接，身份和审批落在对应业务端。",
+  "limits": "自托管不等于推理不出端；未测频道权限、身份映射和重复事件。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/sandbox-quantum/switch"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/switch-11?launch=switch-ai"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 12/9 日榜第 4；周榜第 7、351 points。"
+    }
+  ]
+}

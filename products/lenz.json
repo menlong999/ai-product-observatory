@@ -1,0 +1,38 @@
+{
+  "id": "lenz",
+  "name": "Lenz",
+  "category": "文档事实与引证核验",
+  "date": "2026-12-09",
+  "description": "把草稿拆成可核查陈述，把引用落到原文支持范围；本次发布为 ChatGPT / Claude 入口。",
+  "facts": "把草稿拆成可核查陈述，把引用落到原文支持范围；本次发布为 ChatGPT / Claude 入口。",
+  "signals": "PH 12/9 日榜第 3；周榜第 10、338 points。",
+  "creator": "发布者称负责构建连接器；产品团队已先做文档核对。",
+  "why": "引用存在和引用支持论点，应作为两条判定。",
+  "learn": "引用存在和引用支持论点，应作为两条判定。",
+  "china": "中文制度文本先验证版本、适用地域与授权来源，不用相似文本顶替。",
+  "limits": "未测中文、复杂表格或一手证据不可读时的行为；应用入口并非产品首次出现。",
+  "worth": "Yes",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://lenz.io/product"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/lenz-2"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 12/9 日榜第 3；周榜第 10、338 points。"
+    }
+  ]
+}

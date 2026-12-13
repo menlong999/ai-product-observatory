@@ -1,0 +1,38 @@
+{
+  "id": "concourse",
+  "name": "Concourse",
+  "category": "财务工作流",
+  "date": "2026-12-08",
+  "description": "按条件或定时检查财务数据，用代码计算并把行级来源、审批与写入留下记录。",
+  "facts": "按条件或定时检查财务数据，用代码计算并把行级来源、审批与写入留下记录。",
+  "signals": "PH 周榜第 11、333 points；创始人在发布帖自报已部署逾千个 Agent，分母与客户成效未独立核实。",
+  "creator": "Matt Hafemeister 将内部电子表格填补财务软件空白的做法产品化。",
+  "why": "用模型找事项，金额和核对规则交给可重算代码；审批关联明确收件人和版本。",
+  "learn": "用模型找事项，金额和核对规则交给可重算代码；审批关联明确收件人和版本。",
+  "china": "先试财务只读异常解释，不把收款、付款或总账过账纳入首期。",
+  "limits": "未复核银行接入、财务审计、审批策略或实际交付。",
+  "worth": "Yes",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://www.concourse.ai/insights/build-finance-agents-replace-your-software"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/concourse-2"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 周榜第 11、333 points；创始人在发布帖自报已部署逾千个 Agent，分母与客户成效未独立核实。"
+    }
+  ]
+}

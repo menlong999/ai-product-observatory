@@ -1,0 +1,38 @@
+{
+  "id": "minimail",
+  "name": "Minimail",
+  "category": "本地邮件客户端与 Agent",
+  "date": "2026-12-08",
+  "description": "统一多个 Gmail，并提供 MCP 读取、草拟或发送；作者明确可选 AI 操作会把所用文字发给 Claude，不是离线模型。",
+  "facts": "统一多个 Gmail，并提供 MCP 读取、草拟或发送；作者明确可选 AI 操作会把所用文字发给 Claude，不是离线模型。",
+  "signals": "Show HN 58 points、36 comments；有作者答复，未查到可复核用户/收入。",
+  "creator": "作者 Nick Wolf 从多个 Gmail 账号和现有客户端收费摩擦切入。",
+  "why": "本地存储、外部模型和发信权限要分开建模；草稿可写不等于允许发。",
+  "learn": "本地存储、外部模型和发信权限要分开建模；草稿可写不等于允许发。",
+  "china": "国产邮箱可先做最小授权的只读索引，需验证企业数据出境与发送隔离。",
+  "limits": "未安装或验证默认授权；Gmail 限制与评论者推测不作事实。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "Show HN",
+      "url": "https://news.ycombinator.com/item?id=50807502"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/riseandignite/minimail"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "Show HN 58 points、36 comments；有作者答复，未查到可复核用户/收入。"
+    }
+  ]
+}

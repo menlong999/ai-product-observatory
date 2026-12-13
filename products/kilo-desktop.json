@@ -1,0 +1,38 @@
+{
+  "id": "kilo-desktop",
+  "name": "Kilo Desktop",
+  "category": "并行代码工作台",
+  "date": "2026-12-11",
+  "description": "统一多会话和差异、PR 状态；发布记录增加 Notebook 运行或重启前询问。",
+  "facts": "统一多会话和差异、PR 状态；发布记录增加 Notebook 运行或重启前询问。",
+  "signals": "PH 周榜第 3、451 points；12/11 官方版本说明。10 月已首发，不当新产品首发。",
+  "creator": "Kilo 团队把原编辑器和 CLI 能力延伸到独立桌面。",
+  "why": "比并行数更重要的是每个会话是否能找到正确 diff、审批与验收。",
+  "learn": "比并行数更重要的是每个会话是否能找到正确 diff、审批与验收。",
+  "china": "适合团队做交付会话队列；本地模型选项与本地全流程是两回事。",
+  "limits": "未验证本地模型效果、Notebook 强制边界或工作区隔离。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://kilo.ai/docs/desktop/release-notes"
+    },
+    {
+      "platform": "发布方",
+      "url": "https://kilo.ai/desktop"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 周榜第 3、451 points；12/11 官方版本说明。10 月已首发，不当新产品首发。"
+    }
+  ]
+}

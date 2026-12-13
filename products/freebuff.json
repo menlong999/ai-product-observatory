@@ -1,0 +1,38 @@
+{
+  "id": "freebuff",
+  "name": "Buffy by Freebuff",
+  "category": "个人助理与执行委派",
+  "date": "2026-12-08",
+  "description": "跨设备对话连接日程与应用，也可委派长工给自家或已配置的 coding agent；发布方称支付每次需许可。",
+  "facts": "跨设备对话连接日程与应用，也可委派长工给自家或已配置的 coding agent；发布方称支付每次需许可。",
+  "signals": "PH 12/8 日榜第 1；周榜第 1、574 points。",
+  "creator": "Freebuff 团队先做 coding assistant，将广告支持的产品延伸到个人助理。",
+  "why": "把授权、任务状态与回传做成独立界面，而不只有一个对话框。",
+  "learn": "把授权、任务状态与回传做成独立界面，而不只有一个对话框。",
+  "china": "先看国产消息入口提醒能否按时、去重、回读，再考虑广泛接入。",
+  "limits": "广告模式是厂商描述；隐私、持续可用性与支出权限未实测，热度不等于留存。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://freebuff.com/docs/buffy"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/freebuff-2"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 12/8 日榜第 1；周榜第 1、574 points。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "suncly",
+  "name": "Suncly",
+  "category": "MCP 工具契约",
+  "date": "2026-12-08",
+  "description": "在测试账号检查工具实际副作用是否符合声明，给发现签名；不能确认时不当作通过。",
+  "facts": "在测试账号检查工具实际副作用是否符合声明，给发现签名；不能确认时不当作通过。",
+  "signals": "PH 产品页快照第 28、72 points。关注点是具体测试机制而非票数。",
+  "creator": "联合创始人 Kasper 在发布中解释了只读标签与实际工具行为不一致的风险。",
+  "why": "工具契约要落到目标系统读回；同一工具换版本后重测。",
+  "learn": "工具契约要落到目标系统读回；同一工具换版本后重测。",
+  "china": "在国产协作和 ERP 的隔离租户做读取与误写对照。",
+  "limits": "签名只固定当次报告，不证明覆盖所有路径；未运行。",
+  "worth": "Yes",
+  "observed_at": "2026-12-13",
+  "first_seen": "2026-W50",
+  "last_seen": "2026-W50",
+  "weeks": [
+    "2026-W50"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/suncly"
+    },
+    {
+      "platform": "发布方",
+      "url": "https://dev.to/suncly/your-mcp-servers-tool-labels-are-a-promise-nobody-checks-them-3b3p"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W50",
+      "event": "本轮选入",
+      "signal": "PH 产品页快照第 28、72 points。关注点是具体测试机制而非票数。"
+    }
+  ]
+}
