@@ -1,0 +1,34 @@
+{
+  "id": "inflow-ai",
+  "name": "Inflow AI",
+  "date": "2026-12-18",
+  "category": "桌面效率",
+  "description": "开发者称桌面工具借助工作上下文在各种输入框生成结果。",
+  "facts": "开发者称桌面工具借助工作上下文在各种输入框生成结果。",
+  "signals": "PH 12/18 日榜 #3；未核付费留存。",
+  "creator": "发布团队以跨应用上下文和输入框为入口，而非另做聊天窗口。",
+  "why": "把谁能读取上下文、何时写入当前窗口、用户如何撤销分开验收。",
+  "learn": "把谁能读取上下文、何时写入当前窗口、用户如何撤销分开验收。",
+  "china": "中文跨应用摘要先做用户明确选择的上下文；敏感应用默认排除。",
+  "limits": "本地记忆不证明模型调用离线，也未独立验证系统行为。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/meridian-16"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "PH 12/18 日榜 #3；未核付费留存。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "omega",
+  "name": "Omega",
+  "date": "2026-12-14",
+  "category": "多 Agent 运行时",
+  "description": "v1.1.0 为引导消息补可持久审计回执，并标出无法计价的调用。",
+  "facts": "v1.1.0 为引导消息补可持久审计回执，并标出无法计价的调用。",
+  "signals": "GitHub v1.1.0，由项目发布；未核周增长。",
+  "creator": "Future AGI 把团队运行、追踪和预算工具并入同一套产品。",
+  "why": "不可计价不是零成本；任务接管也应留下回执。",
+  "learn": "不可计价不是零成本；任务接管也应留下回执。",
+  "china": "跨业务部门的长任务可先保留最小、可归因日志。",
+  "limits": "未验证审计、续跑与会话权限在定制部署中可互换。",
+  "worth": "Yes",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/future-agi/omega/releases/tag/v1.1.0"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "GitHub v1.1.0，由项目发布；未核周增长。"
+    }
+  ]
+}

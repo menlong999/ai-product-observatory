@@ -1,0 +1,34 @@
+{
+  "id": "sakana-code",
+  "name": "Sakana Code",
+  "date": "2026-12-15",
+  "category": "Coding Agent",
+  "description": "发布开放源码编程代理，并同时介绍 Fugu Max v2 编排模型。",
+  "facts": "发布开放源码编程代理，并同时介绍 Fugu Max v2 编排模型。",
+  "signals": "开发方 12 月 15 日原文；无独立活跃或收入数据。",
+  "creator": "Sakana AI 将代理与编排模型作为配对迭代对象。",
+  "why": "将同模型换编排与同编排换模型分开验证。",
+  "learn": "将同模型换编排与同编排换模型分开验证。",
+  "china": "适合中文内部代码库的合成迁移样本，先验证工具兼容。",
+  "limits": "没有独立复跑发布方成绩。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://sakana.ai/sakana-code-release/"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "开发方 12 月 15 日原文；无独立活跃或收入数据。"
+    }
+  ]
+}

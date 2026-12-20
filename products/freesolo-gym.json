@@ -1,0 +1,34 @@
+{
+  "id": "freesolo-gym",
+  "name": "Freesolo Gym",
+  "date": "2026-12-16",
+  "category": "后训练 SaaS",
+  "description": "将训练、部署和灰度流量做成一条产品路径。",
+  "facts": "将训练、部署和灰度流量做成一条产品路径。",
+  "signals": "PH 12/16 官方日榜当次看到 #23；不以聚合器实时名次替代。",
+  "creator": "联合创始人 Tom 在发布页介绍可从小流量逐步扩大。",
+  "why": "把灰度开关、独立验证和权重能否导出视作三件事。",
+  "learn": "把灰度开关、独立验证和权重能否导出视作三件事。",
+  "china": "可研究小团队垂直分类任务，优先对照规则和固定模型。",
+  "limits": "更快、更便宜是宣传；未核导出、可迁移性及收入。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/freesolo-gym"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "PH 12/16 官方日榜当次看到 #23；不以聚合器实时名次替代。"
+    }
+  ]
+}

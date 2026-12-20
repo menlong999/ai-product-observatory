@@ -1,0 +1,34 @@
+{
+  "id": "agentcall",
+  "name": "Agentcall",
+  "date": "2026-12-18",
+  "category": "会议工具",
+  "description": "让 AI 代理进入会议并参与语音交流。",
+  "facts": "让 AI 代理进入会议并参与语音交流。",
+  "signals": "PH 12/18 日榜 #2；12/20 观测产品页 402 points，非活跃用户。",
+  "creator": "发布方把会议接入作为可重复使用的代理能力。",
+  "why": "验证参与者知情、语言切换与退出，分别测仅听与发言。",
+  "learn": "验证参与者知情、语言切换与退出，分别测仅听与发言。",
+  "china": "可研究企业会议平台适配和专用会议角色。",
+  "limits": "90+ 语言是厂商描述，未核真实准确率或带来的付费。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/agentcall-3"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "PH 12/18 日榜 #2；12/20 观测产品页 402 points，非活跃用户。"
+    }
+  ]
+}

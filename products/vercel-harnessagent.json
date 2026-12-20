@@ -1,0 +1,34 @@
+{
+  "id": "vercel-harnessagent",
+  "name": "HarnessAgent v2",
+  "date": "2026-12-16",
+  "category": "运行时",
+  "description": "提供 durable World 时可恢复进程中断的运行，并跨进程发消息、引导或取消。",
+  "facts": "提供 durable World 时可恢复进程中断的运行，并跨进程发消息、引导或取消。",
+  "signals": "官方更新日志；未核安装量。",
+  "creator": "Vercel AI SDK 团队在旧适配层上增加运行持久化。",
+  "why": "先区分会话可恢复与外部写入防重。",
+  "learn": "先区分会话可恢复与外部写入防重。",
+  "china": "给企业文档审批做任务恢复，不碰真实生产写入。",
+  "limits": "v1 会话不能续到 v2；未做现场恢复。",
+  "worth": "Yes",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "发布方",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "官方更新日志；未核安装量。"
+    }
+  ]
+}

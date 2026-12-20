@@ -1,0 +1,34 @@
+{
+  "id": "revolte",
+  "name": "Revolte 2.0",
+  "date": "2026-12-18",
+  "category": "工程工作流",
+  "description": "以可配置的工作流处理重复工程任务，并在自定义节点等待批准。",
+  "facts": "以可配置的工作流处理重复工程任务，并在自定义节点等待批准。",
+  "signals": "PH 12/18 日榜 #1；12/20 观测产品页 395 points，非购买。",
+  "creator": "第三次 PH 发布，以重复工程任务取代泛用助手作为入口。",
+  "why": "审批应明确覆盖哪一份变更，以及改动后是否重审。",
+  "learn": "审批应明确覆盖哪一份变更，以及改动后是否重审。",
+  "china": "围绕国内代码托管及工单，先做测试工单的审阅。",
+  "limits": "审批配置不是已验证的发布权限隔离；无付费采用数据。",
+  "worth": "Yes",
+  "observed_at": "2026-12-20",
+  "first_seen": "2026-W51",
+  "last_seen": "2026-W51",
+  "weeks": [
+    "2026-W51"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/revolte"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W51",
+      "event": "本期发布或讨论",
+      "signal": "PH 12/18 日榜 #1；12/20 观测产品页 395 points，非购买。"
+    }
+  ]
+}
