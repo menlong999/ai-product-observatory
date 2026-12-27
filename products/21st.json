@@ -1,0 +1,34 @@
+{
+  "id": "21st",
+  "name": "21st Taste",
+  "date": "2026-12-24",
+  "category": "设计偏好与工件",
+  "description": "保存参考页面组件以及原因，作为项目偏好供编码代理设计前读取；画布比较、评论再修订，支持多种编码工具。",
+  "facts": "保存参考页面组件以及原因，作为项目偏好供编码代理设计前读取；画布比较、评论再修订，支持多种编码工具。",
+  "signals": "PH 12/24 #1、275 points，周榜本次 #4；前代组件库 2025 发布，非首创；无付费验证。",
+  "creator": "从组件市场和 Agent SDK 演化到项目的设计标准。",
+  "why": "设计规范的可重用单位是参考、理由及验收条件，而非把截图当所有规格。",
+  "learn": "设计规范的可重用单位是参考、理由及验收条件，而非把截图当所有规格。",
+  "china_localization": "中文企业设计系统可记录组件许可、参考版本与改动验收。",
+  "limits": "没有 independent 设计一致性对照，参考版权和共享范围需控制。",
+  "worth": "Yes",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "保存参考页面组件以及原因，作为项目偏好供编码代理设计前读取；画布比较、评论再修订，支持多种编码工具。",
+      "signal": "PH 12/24 #1、275 points，周榜本次 #4；前代组件库 2025 发布，非首创；无付费验证。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "n8n-werk",
+  "name": "n8n Werk",
+  "date": "2026-12-24",
+  "category": "协同 Agent 工作台",
+  "description": "n8n Labs 研究预览，Apache 2.0 Mac Apple Silicon/Linux 桌面端；并行 Agent、周期 Bots、可直接批注图表原型文件，支持自选模型和已有工具。",
+  "facts": "n8n Labs 研究预览，Apache 2.0 Mac Apple Silicon/Linux 桌面端；并行 Agent、周期 Bots、可直接批注图表原型文件，支持自选模型和已有工具。",
+  "signals": "PH 12/24 #4；官方 GitHub 开源，未核销量或 stars 增长。",
+  "creator": "团队称从内部一名工程师自用工具扩展到多人，非第三方独立验证。",
+  "why": "并行只解决队列；直接在产物上批注可形成从审阅到修订的链。",
+  "learn": "并行只解决队列；直接在产物上批注可形成从审阅到修订的链。",
+  "china_localization": "验证中文规格、流程工件的版本化评论与审批。",
+  "limits": "研究预览；评论锚定旧版本还是随修订移动、权限撤销、任务跨设备恢复均未实测。",
+  "worth": "Yes",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/n8n-io/werk"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/n8n-io?launch=n8n-desktop-app"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "n8n Labs 研究预览，Apache 2.0 Mac Apple Silicon/Linux 桌面端；并行 Agent、周期 Bots、可直接批注图表原型文件，支持自选模型和已有工具。",
+      "signal": "PH 12/24 #4；官方 GitHub 开源，未核销量或 stars 增长。"
+    }
+  ]
+}

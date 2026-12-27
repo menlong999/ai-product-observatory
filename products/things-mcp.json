@@ -1,0 +1,38 @@
+{
+  "id": "things-mcp",
+  "name": "Things MCP",
+  "date": "2026-12-22",
+  "category": "个人任务连接",
+  "description": "Things 3.26 公测两个独立默认关闭的 MCP；Mac 可读写现有任务、云端只写新任务/项目且可修改本会话创建对象，不能浏览已有清单。",
+  "facts": "Things 3.26 公测两个独立默认关闭的 MCP；Mac 可读写现有任务、云端只写新任务/项目且可修改本会话创建对象，不能浏览已有清单。",
+  "signals": "PH 12/23 #8、120 points；官方 12/22 版本说明；未核实际授权或付费转化。",
+  "creator": "成熟任务管理器 Cultured Code 选择在现有产品上做有限能力开放，而非重做 AI 待办。",
+  "why": "云端接入无全量读权限也是有价值的产品设计；写入成功不证明可以独立读回。",
+  "learn": "云端接入无全量读权限也是有价值的产品设计；写入成功不证明可以独立读回。",
+  "china_localization": "本地待办与外部 Agent 的最小能力拆分，先测重复任务、撤权与删除。",
+  "limits": "Mac 开启后 AI 供应商可获取完整数据并存于聊天记录；云端不能核对既有列表，版本同步需注意。",
+  "worth": "Yes",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/things"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "Things 3.26 公测两个独立默认关闭的 MCP；Mac 可读写现有任务、云端只写新任务/项目且可修改本会话创建对象，不能浏览已有清单。",
+      "signal": "PH 12/23 #8、120 points；官方 12/22 版本说明；未核实际授权或付费转化。"
+    }
+  ]
+}

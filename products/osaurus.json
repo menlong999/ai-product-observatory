@@ -1,0 +1,34 @@
+{
+  "id": "osaurus",
+  "name": "Osaurus for iPhone and iPad",
+  "date": "2026-12-23",
+  "category": "本地 Agent 远程接入",
+  "description": "伴侣端与 Mac/Windows 主机连接，支持呼叫代理、图片问答及 Mac 工作流，厂商称使用 iroh 点对点端到端加密，无账户或订阅。",
+  "facts": "伴侣端与 Mac/Windows 主机连接，支持呼叫代理、图片问答及 Mac 工作流，厂商称使用 iroh 点对点端到端加密，无账户或订阅。",
+  "signals": "PH 12/23 #10、94 points；此前 7 月主产品 PH #2 不计本周。",
+  "creator": "原有近端代理扩展为移动伴侣，主机仍负责执行。",
+  "why": "与 Devin 云端执行形成对照：远程入口不必要求把本地资料全部迁云。",
+  "learn": "与 Devin 云端执行形成对照：远程入口不必要求把本地资料全部迁云。",
+  "china_localization": "局域网和远程断线重连、设备配对撤销的合成任务原型。",
+  "limits": "点对点并不证明无需中继，主机关机/失联、模型是否实际纯本地、加密实现均未验证。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/osaurus"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "伴侣端与 Mac/Windows 主机连接，支持呼叫代理、图片问答及 Mac 工作流，厂商称使用 iroh 点对点端到端加密，无账户或订阅。",
+      "signal": "PH 12/23 #10、94 points；此前 7 月主产品 PH #2 不计本周。"
+    }
+  ]
+}

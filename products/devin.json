@@ -1,22 +1,23 @@
 {
   "id": "devin",
-  "name": "Devin Bots",
-  "category": "长期委派 / 并行会话",
-  "date": "2026-12-03",
-  "description": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
-  "facts": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
-  "signals": "Cognition 自报自 9 月以来日均合并 PR 增长 95%；不等于 Bots 单独贡献、验收率或客户成本。",
-  "why": "对同类维护任务记录合格任务总量、通过验收的结果、算力和审阅返工；国内可从可回滚的自有仓库开始。",
-  "creator": "官方用 Android 功能对齐说明经常委派的工作，未提供该样例完整对照。",
-  "learn": "对同类维护任务记录合格任务总量、通过验收的结果、算力和审阅返工；国内可从可回滚的自有仓库开始。",
-  "china_localization": "国内可从可回滚的自有仓库开始。",
-  "limits": "来自公开材料；未独立实测或验证实际客户采用。",
+  "name": "Devin for iPhone and iPad",
+  "category": "移动工程接管",
+  "date": "2026-12-23",
+  "description": "移动端文字或语音发起任务，云会话运行，手机通知请求人工输入并支持 PR 审阅合并。",
+  "facts": "移动端文字或语音发起任务，云会话运行，手机通知请求人工输入并支持 PR 审阅合并。",
+  "signals": "PH 12/23 #5、136 points；W49 已记录 Devin Bots，非首次收录；没有移动端付费/使用分母。",
+  "why": "工作运行位置与操作者位置分开；手机审阅也必须绑定提交与测试结果。",
+  "creator": "Cognition 延续此前 Desktop、Terminal 和 Bots，移动端成为既有执行面的补充。",
+  "learn": "工作运行位置与操作者位置分开；手机审阅也必须绑定提交与测试结果。",
+  "china_localization": "远程审阅自有仓库改动先设计只读差异与显式合并。",
+  "limits": "厂商功能描述，不证明手机合并权限、云端持久性或生产安全。",
   "worth": "Yes",
-  "observed_at": "2026-12-06",
+  "observed_at": "2026-12-27",
   "first_seen": "2026-W49",
-  "last_seen": "2026-W49",
+  "last_seen": "2026-W52",
   "weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W52"
   ],
   "sources": [
     {
@@ -26,6 +27,10 @@
     {
       "platform": "官方",
       "url": "https://devin.ai/bots"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/devin-by-cognition"
     }
   ],
   "timeline": [
@@ -33,6 +38,11 @@
       "week": "2026-W49",
       "event": "Bots 可把反复工作交给云会话并集中需要人工决定的节点。并非本周首发；本周新增公司披露的运营信号。",
       "signal": "Cognition 自报自 9 月以来日均合并 PR 增长 95%；不等于 Bots 单独贡献、验收率或客户成本。"
+    },
+    {
+      "week": "2026-W52",
+      "event": "移动端文字或语音发起任务，云会话运行，手机通知请求人工输入并支持 PR 审阅合并。",
+      "signal": "PH 12/23 #5、136 points；W49 已记录 Devin Bots，非首次收录；没有移动端付费/使用分母。"
     }
   ]
 }

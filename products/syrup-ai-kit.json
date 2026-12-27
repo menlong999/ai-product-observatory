@@ -1,0 +1,38 @@
+{
+  "id": "syrup-ai-kit",
+  "name": "Syrup AI Kit",
+  "date": "2026-12-22",
+  "category": "移动端工具评测（候选）",
+  "description": "作者在 Show HN 描述由 Skill 提取应用能力并包装为 Siri 工具，测试套件和 CLI 在真机运行 Siri Evaluations，区分中断与失败并允许故意失败负对照。",
+  "facts": "作者在 Show HN 描述由 Skill 提取应用能力并包装为 Siri 工具，测试套件和 CLI 在真机运行 Siri Evaluations，区分中断与失败并允许故意失败负对照。",
+  "signals": "Show HN 原帖 1 point、1 comment（作者回复），低社区热度；入选因为具体评测机制，非规模化产品。",
+  "creator": "作者自述用开源 Swift/React Native 应用副本做能力发现，iPhone16 Pro 27.3 beta 测试。",
+  "why": "工具可发现、可调用、正确改变状态是三件事；测试应包含故意失败样本。",
+  "learn": "工具可发现、可调用、正确改变状态是三件事；测试应包含故意失败样本。",
+  "china_localization": "移动应用中文意图、否定意图和重复调用的真机合成测试。",
+  "limits": "开发预览只在自有开发版和内部 TestFlight；非 App Store 用户能力，未运行或验证作者结果。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "Show HN",
+      "url": "https://news.ycombinator.com/item?id=51008121"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/airowe/syrup-ai-kit"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "作者在 Show HN 描述由 Skill 提取应用能力并包装为 Siri 工具，测试套件和 CLI 在真机运行 Siri Evaluations，区分中断与失败并允许故意失败负对照。",
+      "signal": "Show HN 原帖 1 point、1 comment（作者回复），低社区热度；入选因为具体评测机制，非规模化产品。"
+    }
+  ]
+}

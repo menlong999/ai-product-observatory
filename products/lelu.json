@@ -1,0 +1,38 @@
+{
+  "id": "lelu",
+  "name": "Lelu",
+  "date": "2026-12-23",
+  "category": "Agent 执行授权",
+  "description": "开源授权引擎，可在 MCP 调用之前评估策略、要求人审，审批绑定被查看的确切参数；文档还描述签名审计链与独立审阅人凭据。",
+  "facts": "开源授权引擎，可在 MCP 调用之前评估策略、要求人审，审批绑定被查看的确切参数；文档还描述签名审计链与独立审阅人凭据。",
+  "signals": "PH 12/23 #11、101 points；MIT 仓库，未核周增长。",
+  "creator": "项目团队第二次 PH 发布，把本地 MCP 与代理路径加入已有治理方案。",
+  "why": "审批不能只是对话中的同意；必须绑定动作及参数，同时独立限制执行路径。",
+  "learn": "审批不能只是对话中的同意；必须绑定动作及参数，同时独立限制执行路径。",
+  "china_localization": "用测试工单对照授权变更和审批后参数变化。",
+  "limits": "未验证所有工具路径均受约束、凭据隔离或审计链实际完整。",
+  "worth": "Yes",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/lelu-ai"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/Lelu-ai/lelu"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "开源授权引擎，可在 MCP 调用之前评估策略、要求人审，审批绑定被查看的确切参数；文档还描述签名审计链与独立审阅人凭据。",
+      "signal": "PH 12/23 #11、101 points；MIT 仓库，未核周增长。"
+    }
+  ]
+}

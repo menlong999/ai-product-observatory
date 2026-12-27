@@ -1,0 +1,38 @@
+{
+  "id": "pushary",
+  "name": "Pushary for Partners",
+  "date": "2026-12-25",
+  "category": "移动审批服务",
+  "description": "产品提供端侧审批通知，将第三方 Agent 的待批准动作送到用户手机，未回答或拒绝则不继续；Partner 文档提供请求计量与沙箱决策。",
+  "facts": "产品提供端侧审批通知，将第三方 Agent 的待批准动作送到用户手机，未回答或拒绝则不继续；Partner 文档提供请求计量与沙箱决策。",
+  "signals": "PH 12/25 #1，周榜本次 #8、242 points；没有真实审批转化率。",
+  "creator": "由个人审批、团队审批到面向第三方产品的用户审批，此次第八次 PH 发布。",
+  "why": "把人需要决策的等待做成独立服务，而不是要求用户留在聊天页。",
+  "learn": "把人需要决策的等待做成独立服务，而不是要求用户留在聊天页。",
+  "china_localization": "企业自有审批通道先做过期、拒绝和版本差异回执，不需要公开用户内容。",
+  "limits": "通知服务不等于授权引擎；接入端仍须落实拒绝、失联、重放和权限。",
+  "worth": "Yes",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/pushary"
+    },
+    {
+      "platform": "官方",
+      "url": "https://pushary.com/docs/agents/build/approval-requests"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "产品提供端侧审批通知，将第三方 Agent 的待批准动作送到用户手机，未回答或拒绝则不继续；Partner 文档提供请求计量与沙箱决策。",
+      "signal": "PH 12/25 #1，周榜本次 #8、242 points；没有真实审批转化率。"
+    }
+  ]
+}

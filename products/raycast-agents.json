@@ -1,0 +1,38 @@
+{
+  "id": "raycast-agents",
+  "name": "Raycast Agents",
+  "date": "2026-12-21",
+  "category": "多模型桌面工作台",
+  "description": "12/17 官方发布、12/21 PH 推广；独立 Mac 应用支持 Claude Code/Codex 路径、导入历史、worktree 与产物审阅；团队能力早期开放。",
+  "facts": "12/17 官方发布、12/21 PH 推广；独立 Mac 应用支持 Claude Code/Codex 路径、导入历史、worktree 与产物审阅；团队能力早期开放。",
+  "signals": "PH 周榜本次 #9、228 points；官方称团队内部使用，未核用户留存。",
+  "creator": "Raycast 从启动器和快捷操作转到可持续任务，官方团队称用它开发新功能。",
+  "why": "切换模型不等于无损迁移状态；应独立复验工具授权、历史归属和审阅产物。",
+  "learn": "切换模型不等于无损迁移状态；应独立复验工具授权、历史归属和审阅产物。",
+  "china_localization": "中文远程协作先验证不同 CLI 接续同一工作目录与权限。",
+  "limits": "不是本周首发；自报效率不当成第三方业绩，worktree 不是安全隔离。",
+  "worth": "Maybe",
+  "observed_at": "2026-12-27",
+  "first_seen": "2026-W52",
+  "last_seen": "2026-W52",
+  "weeks": [
+    "2026-W52"
+  ],
+  "sources": [
+    {
+      "platform": "官方",
+      "url": "https://www.raycast.com/blog/introducing-raycast-agents"
+    },
+    {
+      "platform": "Product Hunt",
+      "url": "https://www.producthunt.com/products/raycast?launch=raycast-agents-2"
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W52",
+      "event": "12/17 官方发布、12/21 PH 推广；独立 Mac 应用支持 Claude Code/Codex 路径、导入历史、worktree 与产物审阅；团队能力早期开放。",
+      "signal": "PH 周榜本次 #9、228 points；官方称团队内部使用，未核用户留存。"
+    }
+  ]
+}
